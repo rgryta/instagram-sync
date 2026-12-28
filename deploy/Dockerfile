@@ -6,7 +6,7 @@
 # needed a 2.7 GB Playwright image; Instagram's own web client is no longer in the loop.
 
 # The latest stable Rust, matching the manifest's rust-version. Bump both together.
-FROM rust:1.100-slim-trixie@sha256:e9d95b74296f7126a83ae3d041aeaba1ff4c478f13abc5cc034fcf7c131c3d4a AS rust
+FROM rust:1.100-slim-trixie@sha256:ad7ede69a91f2774ba938f9beeb7971568f056854f269b7be7b27cfb4d72062e AS rust
 WORKDIR /build
 RUN rustup target add x86_64-unknown-linux-musl \
     && apt-get update -qq \
